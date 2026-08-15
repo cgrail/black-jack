@@ -10,7 +10,7 @@ public class BlackJack {
     private final List<Card> gameCards;
     private final Random random = new Random();
 
-    static class Card {
+    class Card {
         String name;
         int value;
 
@@ -25,7 +25,7 @@ public class BlackJack {
         }
     }
 
-    static class Player {
+    class Player {
         String name;
         List<Card> cards = new ArrayList<>();
 
