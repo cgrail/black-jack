@@ -35,10 +35,14 @@ public class BlackJack {
     }
 
     public static void main(String[] args) {
-        new BlackJack();
+        new BlackJack().run();
     }
 
     public BlackJack() {
+        this.gameCards = createCards();
+    }
+
+    public void run() {
         var playerCountString = IO.readln("How many players: ");
         var playerCount = Integer.parseInt(playerCountString);
 
@@ -46,8 +50,6 @@ public class BlackJack {
         for (int i = 1; i <= playerCount; i++) {
             players.add(new Player("Player " + i));
         }
-
-        this.gameCards = createCards();
 
         for (Player player : players) {
             playTurn(player);
